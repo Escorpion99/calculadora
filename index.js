@@ -80,3 +80,15 @@ function factorial(num1) {
     return resultado;
   }
 }
+
+// Función para calcular el exponente de un número
+function exponente(num1, exponenteNum) {
+    
+  var resultado = 1;
+
+  for (var i = 0; i < exponenteNum; i++) {
+    resultado *= num1;
+  }
+
+  return resultado;
+}
