@@ -64,3 +64,19 @@ function multiplicar(num1, num2) {
 function dividir(num1, num2) {
   return num1 / num2;
 }
+
+// Función para calcular el factorial de un número
+function factorial(num1) {
+
+  if (num1 < 0) {
+    return "No se puede calcular el factorial de un número negativo.";
+  } else if (num1 === 0) {
+  } else {
+
+    var resultado = 1;
+    for (var i = 1; i <= num1; i++) {
+      resultado *= i;
+    }
+    return resultado;
+  }
+}
