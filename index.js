@@ -92,3 +92,11 @@ function exponente(num1, exponenteNum) {
 
   return resultado;
 }
+
+// Función para calcular la raíz cuadrada de un número
+function raizCuadrada(num1) {
+  if (num1 < 0) {
+    return "No se puede calcular la raíz cuadrada de un número negativo.";
+  }
+  return Math.sqrt(num1);
+}
