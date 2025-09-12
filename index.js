@@ -48,3 +48,9 @@ function calculadora() {
 
 // Llamar a la función principal
 calculadora();
+
+
+// Función para restar dos números
+function restar(num1, num2) {
+  return num1 - num2;
+}
